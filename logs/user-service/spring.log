@@ -1,0 +1,239 @@
+22:12:56:552  INFO 35220 --- [main] com.hmall.user.UserApplication           : The following 1 profile is active: "local"
+22:12:57:638  INFO 35220 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=dd6eae92-2d8f-398f-a76e-fd1d2600eaf4
+22:12:58:023  INFO 35220 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8084 (http)
+22:12:58:034  INFO 35220 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+22:12:58:034  INFO 35220 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+22:12:58:195  INFO 35220 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+22:12:58:197  INFO 35220 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1617 ms
+22:13:03:710  INFO 35220 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:13:03:740  INFO 35220 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+22:13:05:659  INFO 35220 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:13:05:835  INFO 35220 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of f11d4de1-cead-41b4-a11c-7591df6a81d7
+22:13:05:877  INFO 35220 --- [main] org.reflections.Reflections              : Reflections took 21 ms to scan 1 urls, producing 3 keys and 6 values 
+22:13:05:903  INFO 35220 --- [main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 4 keys and 9 values 
+22:13:05:911  INFO 35220 --- [main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 3 keys and 10 values 
+22:13:05:914  WARN 35220 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:13:05:919  INFO 35220 --- [main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 1 keys and 5 values 
+22:13:05:927  INFO 35220 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 1 keys and 7 values 
+22:13:05:934  INFO 35220 --- [main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 2 keys and 8 values 
+22:13:05:937  WARN 35220 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:13:05:938  INFO 35220 --- [main] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] RpcClient init label, labels = {module=naming, source=sdk}
+22:13:05:940  INFO 35220 --- [main] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+22:13:05:940  INFO 35220 --- [main] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+22:13:05:940  INFO 35220 --- [main] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+22:13:05:942  INFO 35220 --- [main] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] Try to connect to server on start up, server: {serverIp = '192.168.88.130', server main port = 8848}
+22:13:08:681  INFO 35220 --- [main] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] Success to connect to server [192.168.88.130:8848] on start up, connectionId = 1758723187093_192.168.88.1_64922
+22:13:08:682  INFO 35220 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] Notify connected event to listeners.
+22:13:08:683  INFO 35220 --- [main] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+22:13:08:683  INFO 35220 --- [main] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$961/0x00000008007e8440
+22:13:08:738  INFO 35220 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8084 (http) with context path ''
+22:13:08:750  INFO 35220 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP user-service 192.168.88.1:8084 register finished
+22:13:09:252  INFO 35220 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] Receive server push request, request = NotifySubscriberRequest, requestId = 10
+22:13:09:255  INFO 35220 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [f11d4de1-cead-41b4-a11c-7591df6a81d7] Ack server push request, request = NotifySubscriberRequest, requestId = 10
+22:13:10:547  INFO 35220 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:13:10:548  INFO 35220 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+22:13:10:550  INFO 35220 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+22:13:10:569  INFO 35220 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+22:13:10:641  INFO 35220 --- [main] com.hmall.user.UserApplication           : Started UserApplication in 19.415 seconds (JVM running for 20.731)
+22:17:52:992  WARN 35220 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+22:17:52:992  WARN 35220 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+22:17:52:995  WARN 35220 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+22:17:52:997  WARN 35220 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+22:17:53:783  INFO 35220 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+22:17:53:804  INFO 35220 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+22:17:54:138  INFO 35220 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+22:17:54:138  INFO 35220 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@24c885fc[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+22:17:54:139  INFO 35220 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1758723187093_192.168.88.1_64922
+22:17:54:142  INFO 35220 --- [nacos-grpc-client-executor-71] c.a.n.c.remote.client.grpc.GrpcClient    : [1758723187093_192.168.88.1_64922]Ignore complete event,isRunning:false,isAbandon=false
+22:17:54:150  INFO 35220 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@1746aa88[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 72]
+22:18:02:173  INFO 25096 --- [main] com.hmall.user.UserApplication           : The following 1 profile is active: "local"
+22:18:03:048  INFO 25096 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=dd6eae92-2d8f-398f-a76e-fd1d2600eaf4
+22:18:03:512  INFO 25096 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8084 (http)
+22:18:03:524  INFO 25096 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+22:18:03:524  INFO 25096 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+22:18:03:692  INFO 25096 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+22:18:03:693  INFO 25096 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1501 ms
+22:18:08:765  INFO 25096 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:18:08:805  INFO 25096 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+22:18:10:755  INFO 25096 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:18:10:989  INFO 25096 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 12cb6df6-d9ba-4314-a6f9-13a4606485c4
+22:18:11:035  INFO 25096 --- [main] org.reflections.Reflections              : Reflections took 24 ms to scan 1 urls, producing 3 keys and 6 values 
+22:18:11:066  INFO 25096 --- [main] org.reflections.Reflections              : Reflections took 8 ms to scan 1 urls, producing 4 keys and 9 values 
+22:18:11:078  INFO 25096 --- [main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 3 keys and 10 values 
+22:18:11:083  WARN 25096 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:18:11:088  INFO 25096 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 1 keys and 5 values 
+22:18:11:099  INFO 25096 --- [main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 1 keys and 7 values 
+22:18:11:106  INFO 25096 --- [main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 2 keys and 8 values 
+22:18:11:109  WARN 25096 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:18:11:111  INFO 25096 --- [main] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] RpcClient init label, labels = {module=naming, source=sdk}
+22:18:11:114  INFO 25096 --- [main] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+22:18:11:114  INFO 25096 --- [main] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+22:18:11:115  INFO 25096 --- [main] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+22:18:11:117  INFO 25096 --- [main] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] Try to connect to server on start up, server: {serverIp = '192.168.88.130', server main port = 8848}
+22:18:14:365  INFO 25096 --- [main] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] Success to connect to server [192.168.88.130:8848] on start up, connectionId = 1758723492784_192.168.88.1_61727
+22:18:14:366  INFO 25096 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] Notify connected event to listeners.
+22:18:14:367  INFO 25096 --- [main] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+22:18:14:367  INFO 25096 --- [main] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$961/0x00000008007e8440
+22:18:14:423  INFO 25096 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8084 (http) with context path ''
+22:18:14:433  INFO 25096 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP user-service 192.168.88.1:8084 register finished
+22:18:14:916  INFO 25096 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] Receive server push request, request = NotifySubscriberRequest, requestId = 20
+22:18:14:918  INFO 25096 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [12cb6df6-d9ba-4314-a6f9-13a4606485c4] Ack server push request, request = NotifySubscriberRequest, requestId = 20
+22:18:16:214  INFO 25096 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:18:16:215  INFO 25096 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+22:18:16:218  INFO 25096 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+22:18:16:238  INFO 25096 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+22:18:16:309  INFO 25096 --- [main] com.hmall.user.UserApplication           : Started UserApplication in 18.505 seconds (JVM running for 19.531)
+22:19:07:991  WARN 25096 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+22:19:07:991  WARN 25096 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+22:19:07:992  WARN 25096 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+22:19:07:992  WARN 25096 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+22:19:08:645  INFO 25096 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+22:19:08:651  INFO 25096 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+22:19:08:977  INFO 25096 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+22:19:08:978  INFO 25096 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@7e4e3ab[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+22:19:08:978  INFO 25096 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1758723492784_192.168.88.1_61727
+22:19:08:980  INFO 25096 --- [nacos-grpc-client-executor-24] c.a.n.c.remote.client.grpc.GrpcClient    : [1758723492784_192.168.88.1_61727]Ignore complete event,isRunning:false,isAbandon=false
+22:19:08:983  INFO 25096 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@6e0f4ac2[Running, pool size = 6, active threads = 0, queued tasks = 0, completed tasks = 25]
+22:19:22:267  INFO 38844 --- [main] com.hmall.user.UserApplication           : The following 1 profile is active: "local"
+22:19:23:458  INFO 38844 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=dd6eae92-2d8f-398f-a76e-fd1d2600eaf4
+22:19:23:811  INFO 38844 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8084 (http)
+22:19:23:822  INFO 38844 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+22:19:23:823  INFO 38844 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+22:19:23:972  INFO 38844 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+22:19:23:972  INFO 38844 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1679 ms
+22:19:30:995  INFO 38844 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:19:31:038  INFO 38844 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+22:19:33:309  INFO 38844 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:19:33:592  INFO 38844 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of d77d883c-f57c-4371-a1af-8f60b4b04938
+22:19:33:672  INFO 38844 --- [main] org.reflections.Reflections              : Reflections took 43 ms to scan 1 urls, producing 3 keys and 6 values 
+22:19:33:716  INFO 38844 --- [main] org.reflections.Reflections              : Reflections took 15 ms to scan 1 urls, producing 4 keys and 9 values 
+22:19:33:748  INFO 38844 --- [main] org.reflections.Reflections              : Reflections took 27 ms to scan 1 urls, producing 3 keys and 10 values 
+22:19:33:754  WARN 38844 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:19:33:766  INFO 38844 --- [main] org.reflections.Reflections              : Reflections took 12 ms to scan 1 urls, producing 1 keys and 5 values 
+22:19:33:783  INFO 38844 --- [main] org.reflections.Reflections              : Reflections took 12 ms to scan 1 urls, producing 1 keys and 7 values 
+22:19:33:798  INFO 38844 --- [main] org.reflections.Reflections              : Reflections took 10 ms to scan 1 urls, producing 2 keys and 8 values 
+22:19:33:803  WARN 38844 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:19:33:805  INFO 38844 --- [main] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] RpcClient init label, labels = {module=naming, source=sdk}
+22:19:33:809  INFO 38844 --- [main] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+22:19:33:809  INFO 38844 --- [main] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+22:19:33:810  INFO 38844 --- [main] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+22:19:33:813  INFO 38844 --- [main] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] Try to connect to server on start up, server: {serverIp = '192.168.88.130', server main port = 8848}
+22:19:38:287  INFO 38844 --- [main] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] Success to connect to server [192.168.88.130:8848] on start up, connectionId = 1758723576652_192.168.88.1_60824
+22:19:38:289  INFO 38844 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] Notify connected event to listeners.
+22:19:38:290  INFO 38844 --- [main] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+22:19:38:290  INFO 38844 --- [main] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$961/0x000000080076fc40
+22:19:38:367  INFO 38844 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8084 (http) with context path ''
+22:19:38:383  INFO 38844 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP user-service 192.168.88.1:8084 register finished
+22:19:38:863  INFO 38844 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] Receive server push request, request = NotifySubscriberRequest, requestId = 39
+22:19:38:866  INFO 38844 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [d77d883c-f57c-4371-a1af-8f60b4b04938] Ack server push request, request = NotifySubscriberRequest, requestId = 39
+22:19:40:698  INFO 38844 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:19:40:699  INFO 38844 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+22:19:40:704  INFO 38844 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+22:19:40:728  INFO 38844 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+22:19:40:829  INFO 38844 --- [main] com.hmall.user.UserApplication           : Started UserApplication in 23.133 seconds (JVM running for 24.24)
+22:22:53:453  WARN 38844 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+22:22:53:453  WARN 38844 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+22:22:53:454  WARN 38844 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+22:22:53:455  WARN 38844 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+22:22:54:074  INFO 38844 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+22:22:54:080  INFO 38844 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+22:22:54:400  INFO 38844 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+22:22:54:401  INFO 38844 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@331a1805[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+22:22:54:401  INFO 38844 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1758723576652_192.168.88.1_60824
+22:22:54:402  INFO 38844 --- [nacos-grpc-client-executor-50] c.a.n.c.remote.client.grpc.GrpcClient    : [1758723576652_192.168.88.1_60824]Ignore complete event,isRunning:false,isAbandon=false
+22:22:54:408  INFO 38844 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@b8d98ac[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 51]
+22:23:09:061  INFO 34552 --- [main] com.hmall.user.UserApplication           : The following 1 profile is active: "local"
+22:23:09:960  INFO 34552 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=dd6eae92-2d8f-398f-a76e-fd1d2600eaf4
+22:23:10:321  INFO 34552 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8084 (http)
+22:23:10:330  INFO 34552 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+22:23:10:330  INFO 34552 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+22:23:10:472  INFO 34552 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+22:23:10:473  INFO 34552 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1391 ms
+22:23:15:290  INFO 34552 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:23:15:314  INFO 34552 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+22:23:17:203  INFO 34552 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:23:17:365  INFO 34552 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 1cb24774-8a25-44cf-a097-3bfa774d0c9a
+22:23:17:399  INFO 34552 --- [main] org.reflections.Reflections              : Reflections took 18 ms to scan 1 urls, producing 3 keys and 6 values 
+22:23:17:429  INFO 34552 --- [main] org.reflections.Reflections              : Reflections took 15 ms to scan 1 urls, producing 4 keys and 9 values 
+22:23:17:437  INFO 34552 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 3 keys and 10 values 
+22:23:17:439  WARN 34552 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:23:17:444  INFO 34552 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 1 keys and 5 values 
+22:23:17:452  INFO 34552 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 1 keys and 7 values 
+22:23:17:459  INFO 34552 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 2 keys and 8 values 
+22:23:17:462  WARN 34552 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:23:17:463  INFO 34552 --- [main] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] RpcClient init label, labels = {module=naming, source=sdk}
+22:23:17:465  INFO 34552 --- [main] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+22:23:17:465  INFO 34552 --- [main] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+22:23:17:466  INFO 34552 --- [main] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+22:23:17:467  INFO 34552 --- [main] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] Try to connect to server on start up, server: {serverIp = '192.168.88.130', server main port = 8848}
+22:23:20:004  INFO 34552 --- [main] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] Success to connect to server [192.168.88.130:8848] on start up, connectionId = 1758723798451_192.168.88.1_57078
+22:23:20:005  INFO 34552 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] Notify connected event to listeners.
+22:23:20:006  INFO 34552 --- [main] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+22:23:20:007  INFO 34552 --- [main] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$960/0x0000000800820040
+22:23:20:066  INFO 34552 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8084 (http) with context path ''
+22:23:20:075  INFO 34552 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP user-service 192.168.88.1:8084 register finished
+22:23:20:535  INFO 34552 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] Receive server push request, request = NotifySubscriberRequest, requestId = 56
+22:23:20:537  INFO 34552 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [1cb24774-8a25-44cf-a097-3bfa774d0c9a] Ack server push request, request = NotifySubscriberRequest, requestId = 56
+22:23:21:933  INFO 34552 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:23:21:934  INFO 34552 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+22:23:21:937  INFO 34552 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+22:23:21:957  INFO 34552 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+22:23:22:031  INFO 34552 --- [main] com.hmall.user.UserApplication           : Started UserApplication in 17.794 seconds (JVM running for 18.953)
+22:23:47:588  WARN 34552 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+22:23:47:588  WARN 34552 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+22:23:47:588  WARN 34552 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+22:23:47:589  WARN 34552 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+22:23:48:484  INFO 34552 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+22:23:48:490  INFO 34552 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+22:23:48:825  INFO 34552 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+22:23:48:825  INFO 34552 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@1480b7ec[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+22:23:48:825  INFO 34552 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1758723798451_192.168.88.1_57078
+22:23:48:834  INFO 34552 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@457234fe[Running, pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 18]
+22:24:06:897  INFO 10552 --- [main] com.hmall.user.UserApplication           : The following 1 profile is active: "local"
+22:24:07:919  INFO 10552 --- [main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=dd6eae92-2d8f-398f-a76e-fd1d2600eaf4
+22:24:08:216  INFO 10552 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8084 (http)
+22:24:08:224  INFO 10552 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+22:24:08:224  INFO 10552 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+22:24:08:368  INFO 10552 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+22:24:08:368  INFO 10552 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1456 ms
+22:24:13:107  INFO 10552 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:24:13:136  INFO 10552 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+22:24:14:937  INFO 10552 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:24:15:090  INFO 10552 --- [main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 5a27c251-8485-4e34-bbc9-c043c4027b25
+22:24:15:128  INFO 10552 --- [main] org.reflections.Reflections              : Reflections took 19 ms to scan 1 urls, producing 3 keys and 6 values 
+22:24:15:153  INFO 10552 --- [main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 4 keys and 9 values 
+22:24:15:161  INFO 10552 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 3 keys and 10 values 
+22:24:15:164  WARN 10552 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:24:15:170  INFO 10552 --- [main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 1 keys and 5 values 
+22:24:15:186  INFO 10552 --- [main] org.reflections.Reflections              : Reflections took 13 ms to scan 1 urls, producing 1 keys and 7 values 
+22:24:15:193  INFO 10552 --- [main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 2 keys and 8 values 
+22:24:15:196  WARN 10552 --- [main] org.reflections.Reflections              : given scan urls are empty. set urls in the configuration
+22:24:15:196  INFO 10552 --- [main] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] RpcClient init label, labels = {module=naming, source=sdk}
+22:24:15:199  INFO 10552 --- [main] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] RpcClient init, ServerListFactory = com.alibaba.nacos.client.naming.core.ServerListManager
+22:24:15:199  INFO 10552 --- [main] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+22:24:15:200  INFO 10552 --- [main] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+22:24:15:202  INFO 10552 --- [main] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] Try to connect to server on start up, server: {serverIp = '192.168.88.130', server main port = 8848}
+22:24:17:768  INFO 10552 --- [main] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] Success to connect to server [192.168.88.130:8848] on start up, connectionId = 1758723856224_192.168.88.1_57087
+22:24:17:769  INFO 10552 --- [com.alibaba.nacos.client.remote.worker] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] Notify connected event to listeners.
+22:24:17:770  INFO 10552 --- [main] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+22:24:17:770  INFO 10552 --- [main] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$$Lambda$960/0x0000000800820040
+22:24:17:810  INFO 10552 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8084 (http) with context path ''
+22:24:17:819  INFO 10552 --- [main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP user-service 192.168.88.1:8084 register finished
+22:24:18:352  INFO 10552 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] Receive server push request, request = NotifySubscriberRequest, requestId = 70
+22:24:18:354  INFO 10552 --- [nacos-grpc-client-executor-9] com.alibaba.nacos.common.remote.client   : [5a27c251-8485-4e34-bbc9-c043c4027b25] Ack server push request, request = NotifySubscriberRequest, requestId = 70
+22:24:19:557  INFO 10552 --- [main] o.s.cloud.commons.util.InetUtils         : Cannot determine local hostname
+22:24:19:560  INFO 10552 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+22:24:19:562  INFO 10552 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+22:24:19:577  INFO 10552 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+22:24:19:643  INFO 10552 --- [main] com.hmall.user.UserApplication           : Started UserApplication in 17.57 seconds (JVM running for 18.998)
+22:34:40:229  WARN 10552 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Start destroying common HttpClient
+22:34:40:229  WARN 10552 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Start destroying Publisher
+22:34:40:243  WARN 10552 --- [Thread-5] c.a.nacos.common.notify.NotifyCenter     : [NotifyCenter] Destruction of the end
+22:34:40:244  WARN 10552 --- [Thread-8] c.a.n.common.http.HttpClientBeanHolder   : [HttpClientBeanHolder] Destruction of the end
+22:34:40:947  INFO 10552 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registering from Nacos Server now...
+22:34:40:953  INFO 10552 --- [SpringApplicationShutdownHook] c.a.c.n.registry.NacosServiceRegistry    : De-registration finished.
+22:34:41:278  INFO 10552 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown rpc client, set status to shutdown
+22:34:41:278  INFO 10552 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Shutdown client event executor java.util.concurrent.ScheduledThreadPoolExecutor@61392aaa[Running, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 0]
+22:34:41:278  INFO 10552 --- [SpringApplicationShutdownHook] com.alibaba.nacos.common.remote.client   : Close current connection 1758723856224_192.168.88.1_57087
+22:34:41:283  INFO 10552 --- [nacos-grpc-client-executor-139] c.a.n.c.remote.client.grpc.GrpcClient    : [1758723856224_192.168.88.1_57087]Ignore complete event,isRunning:false,isAbandon=false
+22:34:41:287  INFO 10552 --- [SpringApplicationShutdownHook] c.a.n.c.remote.client.grpc.GrpcClient    : Shutdown grpc executor java.util.concurrent.ThreadPoolExecutor@3cfb67ff[Running, pool size = 5, active threads = 0, queued tasks = 0, completed tasks = 140]

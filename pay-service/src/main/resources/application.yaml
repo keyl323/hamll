@@ -1,0 +1,21 @@
+server:
+  port: 8086
+spring:
+  datasource:
+    url: jdbc:mysql://${hm.db.host}:3306/hm-pay?useUnicode=true&characterEncoding=UTF-8&autoReconnect=true&serverTimezone=Asia/Shanghai
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: ${hm.db.pw}
+hm:
+  jwt:
+    location: classpath:hmall.jks
+    alias: hmall
+    password: hmall123
+    tokenTTL: 30m
+  swagger:
+    title: 黑马商城支付服务接口文档
+    package: com.hmall.trade.controller
+  db:
+    database: hm-pay
+
+
